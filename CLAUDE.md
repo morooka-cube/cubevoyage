@@ -9,7 +9,7 @@ npm run dev        # 開発サーバー起動（astro dev）
 npm run build      # 静的サイトビルド（astro build）
 npm run preview    # ビルド結果を workerd 上でプレビュー（astro preview）
 npm run deploy     # ビルド＋Cloudflare Workers デプロイ（cf deploy --prebuilt）
-npm run typecheck  # cf workers types + astro check
+npm run typecheck  # cf workers types + astro sync + tsc（.astro は content mapper で検査。ADR 0008）
 npm test           # Vitest（ビルド成果物 .cloudflare/output/ を読むテストがあるため build 後に実行する）
 npm run test:watch # Vitest ウォッチ実行
 ```
