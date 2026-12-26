@@ -3,10 +3,15 @@
   "include": [".astro/types.d.ts", ".cloudflare/types/index.d.ts", "**/*"],
   "exclude": ["dist", "node_modules"],
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
       "@assets/*": ["./src/assets/*"]
     },
     "types": ["@astrojs/cloudflare"]
-  }
+  },
+  "contentMappers": [
+    {
+      "package": "@astrojs/ts-content-mapper",
+      "extensions": [".astro"]
+    }
+  ]
 }
