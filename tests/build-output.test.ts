@@ -164,8 +164,15 @@ describe("画像最適化", () => {
 });
 
 describe("アナリティクス計測", () => {
-  it("全ページ共通のビーコン送信先が埋め込まれる", () => {
-    expect(read("index.html")).toContain("/api/hit");
-    expect(read("how-to-solve/index.html")).toContain("/api/hit");
-  });
+  // trailingSlash: 'always' のため、末尾スラッシュなしの /api/hit はリダイレクトされる
+  const quotedEndpoint = (path: string) => new RegExp(`["'\`]${path}["'\`]`);
+
+  it.each(["index.html", "how-to-solve/index.html"])(
+    "%s に末尾スラッシュ付きのビーコン送信先が埋め込まれる",
+    (file) => {
+      const html = read(file);
+      expect(html).toMatch(quotedEndpoint("/api/hit/"));
+      expect(html).not.toMatch(quotedEndpoint("/api/hit"));
+    },
+  );
 });
