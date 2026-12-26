@@ -164,7 +164,7 @@ describe("画像最適化", () => {
 });
 
 describe("アナリティクス計測", () => {
-  // trailingSlash: 'always' のため、末尾スラッシュなしの /api/hit はリダイレクトされる
+  // 送信先は trailingSlash: 'always' に合わせた末尾スラッシュ付きの /api/hit/
   const quotedEndpoint = (path: string) => new RegExp(`["'\`]${path}["'\`]`);
 
   it.each(["index.html", "how-to-solve/index.html"])(

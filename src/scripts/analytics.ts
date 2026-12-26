@@ -2,7 +2,7 @@
 // ファーストパーティ・Cookie/追跡なし。/api/hit/ へ現在ページの情報を送る。
 // BaseLayout の <script> から import して読み込む（ページ読み込み時に一度実行）。
 
-// サイトは trailingSlash: 'always' のため、末尾スラッシュ付きで送ってリダイレクトを避ける。
+// 送信先。サイトの trailingSlash: 'always' に合わせて末尾スラッシュ付きにする。
 const HIT_ENDPOINT = '/api/hit/';
 
 interface PageviewPayload {
