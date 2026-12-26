@@ -1,4 +1,4 @@
-// ビルド成果物（dist/）のスモークテスト。
+// ビルド成果物（.cloudflare/output/）のスモークテスト。
 // 依存パッケージ更新でルーティング・画像最適化・サイトマップ等が壊れていないかを検出する。
 import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -6,8 +6,10 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { PRIMARY_SLUGS, SITE } from "../src/lib/site";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const clientDir = `${root}dist/client`;
-const serverDir = `${root}dist/server`;
+// Cloudflare Vite プラグインが出力する Build Output Specification（v1）の Worker ディレクトリ
+const workerDir = `${root}.cloudflare/output/v1/workers/default`;
+const clientDir = `${workerDir}/assets`;
+const serverDir = `${workerDir}/bundle`;
 const contentDir = `${root}src/content`;
 
 const read = (relPath: string) => readFileSync(`${clientDir}/${relPath}`, "utf8");
@@ -40,7 +42,7 @@ function contentUrlPaths(dir = contentDir, prefix = ""): string[] {
 beforeAll(() => {
   if (!existsSync(clientDir)) {
     throw new Error(
-      "dist/ が見つかりません。`npm run build` を実行してからテストしてください。"
+      ".cloudflare/output/ が見つかりません。`npm run build` を実行してからテストしてください。"
     );
   }
 });

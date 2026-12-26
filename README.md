@@ -38,7 +38,7 @@ public/
   robots.txt
 tests/
   nav-core.test.ts     ← ナビ導出ロジックの単体テスト
-  build-output.test.ts ← dist/ の生成結果を検証するスモークテスト
+  build-output.test.ts ← ビルド成果物を検証するスモークテスト
 ```
 
 ---
@@ -53,20 +53,20 @@ npm install
 
 ```bash
 npm run dev       # 開発サーバー（http://localhost:4321）
-npm run build     # dist/ に出力
-npm run preview   # wrangler dev（Cloudflare Workers シミュレーションでプレビュー）
+npm run build     # .cloudflare/output/ に出力
+npm run preview   # astro preview（ビルド結果を workerd 上でプレビュー）
 npm run deploy    # ビルド＋Cloudflare Workers デプロイ
 ```
 
 ## テスト・型チェック
 
 ```bash
-npm run typecheck            # wrangler types + astro check（型エラーで失敗）
-npm run build && npm test    # 単体テスト＋ dist/ のスモークテスト
+npm run typecheck            # cf workers types + astro check（型エラーで失敗）
+npm run build && npm test    # 単体テスト＋ビルド成果物のスモークテスト
 npm run test:watch           # ウォッチ実行
 ```
 
-`tests/build-output.test.ts` は `dist/` を読むため、先に `npm run build` が必要です。
+`tests/build-output.test.ts` はビルド成果物（`.cloudflare/output/`）を読むため、先に `npm run build` が必要です。
 
 GitHub Actions（`.github/workflows/ci.yml`）が push（main）と全 PR で
 typecheck → build → test を実行します。Dependabot の依存更新 PR はこの CI が
@@ -110,7 +110,7 @@ order: 2        # 兄弟ページ間のソート順（昇順）
 |---|---|
 | 送信 | `BaseLayout.astro` から `src/scripts/analytics.ts` を読み込み → `navigator.sendBeacon('/api/hit', …)` |
 | 収集 | `src/pages/api/hit.ts`（SSR）。D1 に記録 |
-| 保存先 | D1 データベース `cubevoyage_analytics`（`wrangler.toml` でバインド済み・無料枠） |
+| 保存先 | D1 データベース `cubevoyage_analytics`（`cloudflare.config.ts` でバインド済み・無料枠） |
 | 閲覧 | `src/pages/admin/analytics.astro`（SSR・Basic 認証）→ D1 を直接クエリ |
 
 記録項目：パス / リファラのホスト / 国（`cf-ipcountry`）/ デバイス（UA から desktop・mobile）/ 画面幅。
@@ -125,14 +125,14 @@ API トークンは不要（Worker が D1 バインディングを直接クエ�
 
 ### セットアップ（別アカウントへデプロイする場合）
 
-D1 バインディングは `wrangler.toml` に設定済み。別の Cloudflare アカウントへデプロイする際は、
-デプロイ前に同名の D1 を作成して `database_id` を差し替える（D1 バインドが無いと `/api/hit` は計測イベントを保存できず、そのまま失われる）：
+Worker の名前・互換性設定・バインディングは `cloudflare.config.ts` に定義している。
+別の Cloudflare アカウントへデプロイする際は、デプロイ前に同名の D1 を作成して `ANALYTICS_DB` の `id` を差し替える（D1 バインドが無いと `/api/hit` は計測イベントを保存できず、そのまま失われる）：
 
 ```bash
-npx wrangler d1 create cubevoyage_analytics
-# 出力された database_id を wrangler.toml の [[d1_databases]] に反映
-npx wrangler d1 migrations apply cubevoyage_analytics --remote   # migrations/ を適用
-npx wrangler secret put ANALYTICS_DASH_KEY   # ダッシュボード閲覧用パスワード
+npx cf d1 create --name cubevoyage_analytics
+# 出力されたデータベース ID を cloudflare.config.ts の ANALYTICS_DB の id に反映
+npx cf d1 migrations apply <データベース ID>         # migrations/ を適用（--local でローカル）
+npx cf workers secrets update ANALYTICS_DASH_KEY --worker cubevoyage   # ダッシュボード閲覧用パスワード
 npm run deploy
 ```
 
