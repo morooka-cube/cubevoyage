@@ -39,6 +39,8 @@ content mapper 機能を使う `@astrojs/ts-content-mapper` を提供してい�
     `@napi-rs/wasm-runtime` の peer 解決で `sharp` 由来の `@emnapi/runtime` 1.x が使われる。
     すると WASM モジュールのエクスポートが登録されず、すべての `.astro` で
     `convertToTsx is not a function`（astro1001）になる。
+    上流では withastro/compiler-rs#258 で報告済み（未解決）。修正 PR withastro/compiler-rs#265 は
+    ローダーが `@emnapi/core` / `@emnapi/runtime` を自身の依存から直接読み込むように変える（2026-12-26 時点で未マージ）。
   - `overrides` のスコープを `@astrojs/astro2tsx` 配下に限定する。他の WASM ビルド（`sharp` など）は自身の配下にある 1.x を使い続ける。
 
 ## 影響
@@ -54,7 +56,11 @@ content mapper 機能を使う `@astrojs/ts-content-mapper` を提供してい�
 - `@astrojs/ts-content-mapper` は 0.x で、Astro 本体への同梱（withastro/astro#17852）もまだ途中。
   挙動が変わる可能性がある。
 - `astro check` が出していた hint（非推奨 API の利用など）は `tsc` では出ない。型エラーだけを報告する。
-- `overrides` は `@astrojs/astro2tsx` が依存を修正したら不要になる。更新時に外せるか確認する。
-  `@astrojs/astro2tsx` が `@emnapi/*` の別バージョンに上がると固定値とずれ、再び `convertToTsx is not a function` になる。
-  その場合は固定値を `@astrojs/astro2tsx` の依存に合わせるか、override を外す。
+- `overrides` は withastro/compiler-rs#265 を含む `@astrojs/astro2tsx` がリリースされたら不要になる。
+  修正が 0.1.x で出れば、`@astrojs/ts-content-mapper` の `^0.1.6` 指定のままロックファイルの更新で取り込める
+  （0.2 以降なら `@astrojs/ts-content-mapper` の更新も要る）。取り込む際は override を削除して `npm install` で
+  ロックファイルを更新し、`npm ci` から typecheck まで通ることを確認する。
+- override を残している間に `@astrojs/astro2tsx` の `@emnapi/runtime`（または `@emnapi/core`）が別バージョンに上がると、
+  固定値とずれて再び `convertToTsx is not a function` になる。その場合は固定値を `@astrojs/astro2tsx` の依存に合わせる
+  （#265 を含む版なら override を外す）。
 - エディタ（VS Code の Astro 拡張）の型チェックは別系統で、この変更の対象外。
