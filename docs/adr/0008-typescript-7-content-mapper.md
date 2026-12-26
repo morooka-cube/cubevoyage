@@ -39,7 +39,7 @@ content mapper 機能を使う `@astrojs/ts-content-mapper` を提供してい�
     `@napi-rs/wasm-runtime` の peer 解決で `sharp` 由来の `@emnapi/runtime` 1.x が使われる。
     すると WASM モジュールのエクスポートが登録されず、すべての `.astro` で
     `convertToTsx is not a function`（astro1001）になる。
-  - `overrides` のスコープを `@astrojs/astro2tsx` 配下に限定し、他パッケージの WASM ビルドには影響させない。
+  - `overrides` のスコープを `@astrojs/astro2tsx` 配下に限定する。他の WASM ビルド（`sharp` など）は自身の配下にある 1.x を使い続ける。
 
 ## 影響
 
@@ -55,4 +55,6 @@ content mapper 機能を使う `@astrojs/ts-content-mapper` を提供してい�
   挙動が変わる可能性がある。
 - `astro check` が出していた hint（非推奨 API の利用など）は `tsc` では出ない。型エラーだけを報告する。
 - `overrides` は `@astrojs/astro2tsx` が依存を修正したら不要になる。更新時に外せるか確認する。
+  `@astrojs/astro2tsx` が `@emnapi/*` の別バージョンに上がると固定値とずれ、再び `convertToTsx is not a function` になる。
+  その場合は固定値を `@astrojs/astro2tsx` の依存に合わせるか、override を外す。
 - エディタ（VS Code の Astro 拡張）の型チェックは別系統で、この変更の対象外。
