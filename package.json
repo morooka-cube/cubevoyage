@@ -4,24 +4,24 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "export TZ=Asia/Tokyo; wrangler types && astro dev",
-    "build": "export TZ=Asia/Tokyo; wrangler types && astro build",
-    "preview": "wrangler dev",
-    "typecheck": "wrangler types && astro check",
+    "dev": "export TZ=Asia/Tokyo; cf workers types && astro dev",
+    "build": "export TZ=Asia/Tokyo; cf workers types && astro build",
+    "preview": "astro preview",
+    "typecheck": "cf workers types && astro check",
     "test": "export TZ=Asia/Tokyo; vitest run",
     "test:watch": "export TZ=Asia/Tokyo; vitest",
     "astro": "astro",
-    "deploy": "export TZ=Asia/Tokyo; wrangler types && astro build && wrangler deploy"
+    "deploy": "export TZ=Asia/Tokyo; cf workers types && astro build && cf deploy --prebuilt"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "cf": "^1.4.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.2",
-    "wrangler": "^4.177.0"
+    "vitest": "^5.1.2"
   }
 }

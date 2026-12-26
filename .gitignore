@@ -5,10 +5,9 @@ dist/
 # dependencies
 node_modules/
 
-# cloudflare
-.wrangler/
-.dev.vars
-worker-configuration.d.ts
+# cloudflare（ビルド出力・生成型・ローカル状態）
+.cloudflare/
+.dev.vars*
 
 # logs
 *.log
@@ -16,7 +15,7 @@ npm-debug.log*
 
 # environment
 .env
-.env.production
+.env.*
 
 # os
 .DS_Store

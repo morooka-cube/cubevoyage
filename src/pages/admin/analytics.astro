@@ -40,10 +40,8 @@ function basicAuthKey(header: string | null): string {
 }
 
 const db = env.ANALYTICS_DB;
-// シークレットは wrangler.toml に現れないため wrangler types の生成型に含まれない。
-// ここでのみ、シークレットを含む形の型として扱う
-const secrets = env as unknown as { ANALYTICS_DASH_KEY?: string };
-const dashKey = secrets.ANALYTICS_DASH_KEY;
+// 未設定の環境では undefined になりうるため、存在チェックしてから使う
+const dashKey: string | undefined = env.ANALYTICS_DASH_KEY;
 const givenKey = basicAuthKey(Astro.request.headers.get('authorization'));
 
 const authorized = Boolean(dashKey) && givenKey.length > 0 && safeEqual(givenKey, dashKey!);
@@ -140,11 +138,11 @@ const dailyMax =
     {!authorized && (
       <p class="err">認証が必要です。ブラウザの認証ダイアログで、ユーザー名は任意・パスワードに
         <code>ANALYTICS_DASH_KEY</code> を入力してください。
-        （<code>wrangler secret put ANALYTICS_DASH_KEY</code> 未設定の場合はまず設定してください）</p>
+        （<code>cf workers secrets update ANALYTICS_DASH_KEY --worker cubevoyage</code> 未設定の場合はまず設定してください）</p>
     )}
 
     {authorized && fatalError && (
-      <div class="err">集計に失敗しました：{fatalError}<br />スキーマ未適用の可能性があります（wrangler d1 migrations apply を実行してください）。</div>
+      <div class="err">集計に失敗しました：{fatalError}<br />スキーマ未適用の可能性があります（cf d1 migrations apply を実行してください）。</div>
     )}
 
     {authorized && !fatalError && (
