@@ -61,7 +61,7 @@ npm run deploy    # ビルド＋Cloudflare Workers デプロイ
 ## テスト・型チェック
 
 ```bash
-npm run typecheck            # cf workers types + astro check（型エラーで失敗）
+npm run typecheck            # cf workers types + astro sync + tsc（.astro も検査。型エラーで失敗）
 npm run build && npm test    # 単体テスト＋ビルド成果物のスモークテスト
 npm run test:watch           # ウォッチ実行
 ```
