@@ -21,7 +21,6 @@ jobs:
     env:
       TZ: Asia/Tokyo
       ASTRO_TELEMETRY_DISABLED: '1'
-      WRANGLER_SEND_METRICS: 'false'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -38,6 +37,6 @@ jobs:
       - name: Build
         run: npm run build
 
-      # dist/ の中身を検証するテストを含むため build の後に実行する
+      # ビルド成果物（.cloudflare/output/）を検証するテストを含むため build の後に実行する
       - name: Test
         run: npm test

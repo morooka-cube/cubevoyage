@@ -7,10 +7,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm run dev        # 開発サーバー起動（astro dev）
 npm run build      # 静的サイトビルド（astro build）
-npm run preview    # Cloudflare Workers シミュレーションでプレビュー（wrangler dev）
-npm run deploy     # ビルド＋Cloudflare Workers デプロイ
-npm run typecheck  # wrangler types + astro check
-npm test           # Vitest（dist/ を読むテストがあるため build 後に実行する）
+npm run preview    # ビルド結果を workerd 上でプレビュー（astro preview）
+npm run deploy     # ビルド＋Cloudflare Workers デプロイ（cf deploy --prebuilt）
+npm run typecheck  # cf workers types + astro check
+npm test           # Vitest（ビルド成果物 .cloudflare/output/ を読むテストがあるため build 後に実行する）
 npm run test:watch # Vitest ウォッチ実行
 ```
 
@@ -101,7 +101,9 @@ order: 2        # 兄弟ページ間のソート順（昇順）
 
 - ほぼ全ページ SSG（`output: 'static'`）
 - teapot ルートのみ SSR（Cloudflare Workers 上でオンデマンドレンダリング）
-- Cloudflare Workers の静的アセット配信はアセット未一致時に自動で Worker へフォールバックするため、`/teapot` のような非静的ルートは追加設定なしで Worker 側にルーティングされる（`wrangler.toml` に `pages_build_output_dir` は設定しない = Pages ではなく Workers 用の構成）
+- Worker の名前・互換性設定・バインディング（D1 `ANALYTICS_DB`、secret `ANALYTICS_DASH_KEY`）は `cloudflare.config.ts` に定義する（`wrangler.toml` は使わない。経緯は ADR 0007）
+- ビルド出力は `.cloudflare/output/v1/`（Build Output Specification）。静的ファイルは `workers/default/assets/`、Worker は `workers/default/bundle/`
+- Cloudflare Workers の静的アセット配信はアセット未一致時に自動で Worker へフォールバックするため、`/teapot` のような非静的ルートは追加設定なしで Worker 側にルーティングされる（Pages ではなく Workers 用の構成）
 - `trailingSlash: 'always'` — 末尾スラッシュを必須にする
 
 ### 画像
