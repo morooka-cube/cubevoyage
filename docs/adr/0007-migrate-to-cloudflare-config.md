@@ -30,13 +30,16 @@ Worker の設定を `cloudflare.config.ts`（`cf/config`）からのみ読む。
 
 ## 決定
 
-- `npx cf migrate` で `wrangler.toml` を `cloudflare.config.ts` へ変換し、`wrangler.toml` を削除する。
+- `npx cf migrate --force` で `wrangler.toml` を `cloudflare.config.ts` へ変換し、`wrangler.toml` を削除する。
   名前・`compatibilityDate`・`compatibilityFlags`・observability・D1 バインディングを移す。
 - D1 の `migrations_dir` は設定から外す。ディレクトリは引き続き `migrations/` で、`cf d1 migrations apply` の既定値と一致する。
 - secret `ANALYTICS_DASH_KEY` を `bindings.secret()` として宣言する。これで生成型に含まれ、
   ADR 0003 で残した `/admin/analytics` のキャストが不要になる。
 - npm スクリプトを `cf` に統一する（型生成 `cf workers types`、デプロイ `cf deploy --prebuilt`、
   プレビュー `astro preview`）。`wrangler` の devDependency は削除する。
+  `cf` は devDependency に加える（`@cloudflare/vite-plugin` は `@astrojs/cloudflare` の依存として入るため直接は加えない）。
+- アダプターのエラーメッセージは `npx cf migrate --bundler vite` を案内するが、導入した `cf` 1.4.0 には
+  `--bundler` オプションが無いため、`--force`（検出した設定をそのまま使う）で実行した。
 - ビルド成果物のスモークテスト（ADR 0005）は `.cloudflare/output/v1/workers/default/` を読む。
 
 ## 影響
@@ -53,4 +56,3 @@ Worker の設定を `cloudflare.config.ts`（`cf/config`）からのみ読む。
 - Cloudflare Workers Builds（ダッシュボードの Git 連携ビルド）のデプロイコマンドを
   `npx wrangler deploy` から `npx cf deploy --prebuilt` に変える必要がある。これはリポジトリ外の設定。
 - `cf` CLI は新しいツールで、コマンド体系が Wrangler と異なる（例: secret は `cf workers secrets update`）。
-- v14 の Wrangler 出力にあった `upload_source_maps` に当たる設定は新形式に無く、ソースマップはアップロードされない。

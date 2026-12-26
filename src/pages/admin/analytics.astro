@@ -138,7 +138,7 @@ const dailyMax =
     {!authorized && (
       <p class="err">認証が必要です。ブラウザの認証ダイアログで、ユーザー名は任意・パスワードに
         <code>ANALYTICS_DASH_KEY</code> を入力してください。
-        （<code>cf workers secrets update ANALYTICS_DASH_KEY</code> 未設定の場合はまず設定してください）</p>
+        （<code>cf workers secrets update ANALYTICS_DASH_KEY --worker cubevoyage</code> 未設定の場合はまず設定してください）</p>
     )}
 
     {authorized && fatalError && (

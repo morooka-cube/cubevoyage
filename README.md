@@ -132,7 +132,7 @@ Worker の名前・互換性設定・バインディングは `cloudflare.config
 npx cf d1 create --name cubevoyage_analytics
 # 出力されたデータベース ID を cloudflare.config.ts の ANALYTICS_DB の id に反映
 npx cf d1 migrations apply <データベース ID>         # migrations/ を適用（--local でローカル）
-npx cf workers secrets update ANALYTICS_DASH_KEY      # ダッシュボード閲覧用パスワード
+npx cf workers secrets update ANALYTICS_DASH_KEY --worker cubevoyage   # ダッシュボード閲覧用パスワード
 npm run deploy
 ```
 
