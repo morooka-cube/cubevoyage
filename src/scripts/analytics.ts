@@ -1,6 +1,9 @@
 // 自前 Web アナリティクスのビーコン送信（クライアント側）。
-// ファーストパーティ・Cookie/追跡なし。/api/hit へ現在ページの情報を送る。
+// ファーストパーティ・Cookie/追跡なし。/api/hit/ へ現在ページの情報を送る。
 // BaseLayout の <script> から import して読み込む（ページ読み込み時に一度実行）。
+
+// 送信先。サイトの trailingSlash: 'always' に合わせて末尾スラッシュ付きにする。
+const HIT_ENDPOINT = '/api/hit/';
 
 interface PageviewPayload {
   p: string; // pathname
@@ -18,9 +21,9 @@ function sendPageview(): void {
     const body = JSON.stringify(payload);
 
     if (navigator.sendBeacon) {
-      navigator.sendBeacon('/api/hit', body);
+      navigator.sendBeacon(HIT_ENDPOINT, body);
     } else {
-      void fetch('/api/hit', { method: 'POST', body, keepalive: true });
+      void fetch(HIT_ENDPOINT, { method: 'POST', body, keepalive: true });
     }
   } catch {
     // 計測失敗はページ体験に影響させない

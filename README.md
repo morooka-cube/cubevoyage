@@ -108,7 +108,7 @@ order: 2        # 兄弟ページ間のソート順（昇順）
 
 | 役割 | 実体 |
 |---|---|
-| 送信 | `BaseLayout.astro` から `src/scripts/analytics.ts` を読み込み → `navigator.sendBeacon('/api/hit', …)` |
+| 送信 | `BaseLayout.astro` から `src/scripts/analytics.ts` を読み込み → `navigator.sendBeacon('/api/hit/', …)` |
 | 収集 | `src/pages/api/hit.ts`（SSR）。D1 に記録 |
 | 保存先 | D1 データベース `cubevoyage_analytics`（`cloudflare.config.ts` でバインド済み・無料枠） |
 | 閲覧 | `src/pages/admin/analytics.astro`（SSR・Basic 認証）→ D1 を直接クエリ |
@@ -141,4 +141,4 @@ npm run deploy
 ## 動作確認のポイント
 
 - 主要ページ・階層ナビ・パンくず・子ページ一覧が表示される
-- ページ閲覧時に `/api/hit` へビーコンが飛ぶ（DevTools の Network で `hit` が 204）
+- ページ閲覧時に `/api/hit/` へビーコンが飛ぶ（DevTools の Network で 204。`/api/hit` への 308 リダイレクトが挟まらない）
