@@ -44,17 +44,22 @@ export function assetLinks(): Plugin {
       return `${imports.join('\n')}\nexport default {\n${table.join('\n')}\n};\n`;
     },
     configureServer(server) {
-      // 開発中に Markdown が追加・変更・削除されたら辞書を作り直す
-      const invalidate = (file: string) => {
-        if (!file.endsWith('.md')) return;
+      // Markdown の変更は load 内の addWatchFile で追跡される。
+      // ここでは Markdown・リンク先ファイルの追加/削除時に辞書を作り直し、ページを再読み込みする
+      const isTarget = (file: string) =>
+        (file.startsWith(contentDir()) && file.endsWith('.md')) ||
+        file === join(root, 'src/home.md') ||
+        file.startsWith(assetsDir());
+      const rebuild = (file: string) => {
+        if (!isTarget(file)) return;
         for (const env of Object.values(server.environments)) {
           const mod = env.moduleGraph.getModuleById(RESOLVED_ID);
           if (mod) env.moduleGraph.invalidateModule(mod);
         }
+        server.ws.send({ type: 'full-reload' });
       };
-      server.watcher.on('add', invalidate);
-      server.watcher.on('change', invalidate);
-      server.watcher.on('unlink', invalidate);
+      server.watcher.on('add', rebuild);
+      server.watcher.on('unlink', rebuild);
     },
   };
 }

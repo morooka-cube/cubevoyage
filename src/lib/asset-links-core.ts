@@ -1,6 +1,6 @@
 // Markdown のリンク先（`[text](@assets/...)`）を src/assets/ の配信 URL に解決するための純粋関数。
 // 画像（`![alt](@assets/...)`）の src は Astro の画像最適化が解決するため対象外。
-// Vite プラグイン（src/integrations/asset-links.ts）と描画コンポーネント
+// Vite プラグイン（src/vite/asset-links.ts）と描画コンポーネント
 // （src/components/MarkdownContent.astro）から使う。
 
 const ASSET_DIR_PREFIX = '@assets/';

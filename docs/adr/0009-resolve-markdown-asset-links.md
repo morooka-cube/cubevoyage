@@ -26,7 +26,7 @@ Astro の Markdown 描画は画像（`img` の `src`）だけを `astro:assets` 
 
 ## 決定
 
-- Vite プラグイン `src/integrations/asset-links.ts` が `src/content/**/*.md` と `src/home.md` を走査し、
+- Vite プラグイン `src/vite/asset-links.ts` が `src/content/**/*.md` と `src/home.md` を走査し、
   画像構文を除いたリンク先の `@assets/...` を列挙して `virtual:asset-links`（パス → 配信 URL の辞書）を生成する。
   各ファイルは `?url&no-inline` で import するため、リンクされたファイルだけが `/_astro/` に原本のまま出力される
   （小さいファイルも data: URI にしない）。

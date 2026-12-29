@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
-import { assetLinks } from './src/integrations/asset-links.ts';
+import { assetLinks } from './src/vite/asset-links.ts';
 
 // https://astro.build/config
 export default defineConfig({
