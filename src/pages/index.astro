@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { Content as HomeContent } from '../home.md';
+import MarkdownContent from '../components/MarkdownContent.astro';
 import { SITE } from '../lib/site';
 import { primaryNav, footerNav } from '../lib/nav';
 import { Image, getImage } from 'astro:assets';
@@ -31,7 +32,7 @@ const optimizedOg = await getImage({ src: brandBanner, format: 'jpeg' });
         <p class="hero-desc">{SITE.description}</p>
       </section>
 
-      <div class="content"><HomeContent /></div>
+      <div class="content"><MarkdownContent><HomeContent /></MarkdownContent></div>
 
       <h2 style="margin-top:2em;">コンテンツ</h2>
       <div class="card-grid">

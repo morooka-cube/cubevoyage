@@ -165,6 +165,26 @@ describe("画像最適化", () => {
   });
 });
 
+describe("@assets へのリンク", () => {
+  const pages = () => contentUrlPaths().map((p) => ({ path: p, html: read(`${p.slice(1)}index.html`) }));
+
+  it("href に @assets/ が未解決のまま残らない", () => {
+    const unresolved = pages().filter(({ html }) => html.includes('href="@assets/'));
+    expect(unresolved.map(({ path }) => path)).toEqual([]);
+  });
+
+  it("サムネイル画像のリンク先が原寸ファイルとして出力される", () => {
+    const html = read("speedcubing/3x3x3bld/coeoalgs/index.html");
+    expect(html).toMatch(/<a href="\/_astro\/CO1\.[\w-]+\.gif"><img [^>]*src="\/_astro\/CO1\.[^"]+\.webp"/);
+  });
+
+  it("解決したリンク先ファイルがすべて存在する", () => {
+    const targets = new Set(pages().flatMap(({ html }) => hrefs(html).filter((h) => h.startsWith("/_astro/"))));
+    expect(targets.size).toBeGreaterThan(300);
+    expect([...targets].filter((t) => !existsSync(`${clientDir}${t}`))).toEqual([]);
+  });
+});
+
 describe("アナリティクス計測", () => {
   // 送信先は trailingSlash: 'always' に合わせた末尾スラッシュ付きの /api/hit/
   const quotedEndpoint = (path: string) => new RegExp(`["'\`]${path}["'\`]`);

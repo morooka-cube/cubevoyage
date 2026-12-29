@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
+import { assetLinks } from './src/integrations/asset-links.ts';
 
 // https://astro.build/config
 export default defineConfig({
@@ -31,5 +32,9 @@ export default defineConfig({
   },
   image: {
     domains: [],
+  },
+  vite: {
+    // Markdown のリンク先 `@assets/...` を配信 URL に解決する（src/components/MarkdownContent.astro）
+    plugins: [assetLinks()],
   },
 });

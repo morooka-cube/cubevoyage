@@ -1,0 +1,9 @@
+---
+// Markdown の描画結果（slot）を受け取り、リンク先の `href="@assets/..."` を配信 URL に置き換えて出力する。
+// 画像の src は Astro の画像最適化が解決するため、ここで扱うのはリンク（a 要素の href）のみ。
+import assetLinkUrls from 'virtual:asset-links';
+import { resolveAssetHrefs } from '../lib/asset-links-core';
+
+const html = await Astro.slots.render('default');
+---
+<Fragment set:html={resolveAssetHrefs(html, assetLinkUrls)} />

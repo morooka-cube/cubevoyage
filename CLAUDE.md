@@ -115,3 +115,6 @@ order: 2        # 兄弟ページ間のソート順（昇順）
 - Astro の画像最適化（`imageService: 'compile'`）を有効化済み。Sharp でビルド時に変換される
 - カバー画像（`coverImage` frontmatter）は `<Image>` コンポーネント（`astro:assets`）で描画する
 - Markdown インライン画像（`![]()` 構文）もビルド時に最適化される。GIF はアニメーションを保持したまま通過する
+- Markdown のリンク先 `[...](@assets/...)`（原寸画像・PDF など）は `src/integrations/asset-links.ts`（仮想モジュール
+  `virtual:asset-links`）と `src/components/MarkdownContent.astro` が `/_astro/` の原本 URL に解決する。
+  Markdown を描画するページは `<Content />` を `<MarkdownContent>` で包む（ADR 0009）
