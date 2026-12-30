@@ -12,10 +12,10 @@ order: 70
 ### そろえ方
 
 まずは、側面のなかから全部そろっている面を探します。  
-[![](@assets/2018/06/749d6b550446e94e5ceddfbfcc3fe51a-300x225.jpg)](@assets/2018/06/749d6b550446e94e5ceddfbfcc3fe51a.jpg)  
+![](@assets/2018/06/749d6b550446e94e5ceddfbfcc3fe51a.jpg)  
 ない場合は後で説明します。  
 見つけたら、このそろっている面が正面にくるようにしましょう。  
-[![](@assets/2018/06/c85fdb8728b5166e248b48f6c17f4539-1-300x225.jpg)](@assets/2018/06/c85fdb8728b5166e248b48f6c17f4539-1.jpg)  
+![](@assets/2018/06/c85fdb8728b5166e248b48f6c17f4539-1.jpg)  
 そして、**この手順を１回か２回やれば、完成です！**  
 ![](@assets/2018/06/m2lbeggineralgimages7.png)
 

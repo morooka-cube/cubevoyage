@@ -56,10 +56,10 @@ WCAIDとは、大会に参加した人に与えられるIDです。
 10桁の英数字で、2回目以降大会に参加する時に必要になります。
 
 WCAIDの意味はこんな感じになります。（特に知っている必要はありません）  
-[![houtoregist4](@assets/2016/03/houtoregist4-300x137.png)](@assets/2016/03/houtoregist4.png)
+![houtoregist4](@assets/2016/03/houtoregist4.png)
 
 自分のWCAIDは、公式大会に参加した後に作成される個人ページに掲載されます。  
-[![houtoregist5](@assets/2016/03/houtoregist5-300x125.png)](@assets/2016/03/houtoregist5.png)
+![houtoregist5](@assets/2016/03/houtoregist5.png)
 
 2回目以降に参加される方は、SCJホームページの自身のプロフィールページにてWCA認証を行ってください。
 

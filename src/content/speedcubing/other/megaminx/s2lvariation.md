@@ -77,7 +77,7 @@ S2Lをいくつかのブロックに分け、それらを順番に揃えてい�
 ![MegaS2L-002](@assets/2016/08/MegaS2L-002-300x225.gif)  
 さらに、そのまた隣にある5パーツのブロックを、あと2箇所揃えます。  
 ![MegaS2L-003](@assets/2016/08/MegaS2L-003-300x225.gif)  
-[![MegaS2L-004](@assets/2016/08/MegaS2L-004-300x225.gif)](@assets/2016/08/MegaS2L-004.gif)  
+![MegaS2L-004](@assets/2016/08/MegaS2L-004.gif)  
 最後は、7パーツからなるブロックを揃えます。  
 ![MegaS2L-014](@assets/2016/08/MegaS2L-014-300x225.gif)  
 ![MegaS2L-005](@assets/2016/08/MegaS2L-005-300x225.gif)

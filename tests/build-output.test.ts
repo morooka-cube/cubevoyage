@@ -168,19 +168,14 @@ describe("画像最適化", () => {
 describe("@assets へのリンク", () => {
   const pages = () => contentUrlPaths().map((p) => ({ path: p, html: read(`${p.slice(1)}index.html`) }));
 
-  it("href に @assets/ が未解決のまま残らない", () => {
+  it("href に @assets/ が残らない（Markdown のリンク先に @assets/ を使っていない）", () => {
     const unresolved = pages().filter(({ html }) => html.includes('href="@assets/'));
     expect(unresolved.map(({ path }) => path)).toEqual([]);
   });
 
-  it("サムネイル画像のリンク先が原寸ファイルとして出力される", () => {
-    const html = read("speedcubing/other/megaminx/block-building/index.html");
-    expect(html).toMatch(/<a href="\/_astro\/IMG_6293\.[\w-]+\.png"><img [^>]*src="\/_astro\/IMG_6293-300x225\.[^"]+\.webp"/);
-  });
-
-  it("解決したリンク先ファイルがすべて存在する", () => {
-    const targets = new Set(pages().flatMap(({ html }) => hrefs(html).filter((h) => h.startsWith("/_astro/"))));
-    expect(targets.size).toBeGreaterThan(50);
+  it("配布ファイル（/downloads/）へのリンク先がすべて存在する", () => {
+    const targets = new Set(pages().flatMap(({ html }) => hrefs(html).filter((h) => h.startsWith("/downloads/"))));
+    expect(targets.size).toBeGreaterThan(0);
     expect([...targets].filter((t) => !existsSync(`${clientDir}${t}`))).toEqual([]);
   });
 });

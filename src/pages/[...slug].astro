@@ -1,7 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
 import DocPage from '../layouts/DocPage.astro';
-import MarkdownContent from '../components/MarkdownContent.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('docs');
@@ -15,5 +14,5 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 ---
 <DocPage frontmatter={entry.data}>
-  <MarkdownContent><Content /></MarkdownContent>
+  <Content />
 </DocPage>

@@ -26,7 +26,7 @@ OLLの全パターン57手順を掲載しています。
 印刷しやすいようにした一覧表です。
 
 **[一覧表（googleドキュメント形式）](https://docs.google.com/document/d/18CjA4AQzQNvfXI4N4mjcxxzZlamZktiaaXABODSetbk/edit?usp=sharing)**　・・・全パターンとその手順を1種類ずつ載せています。  
-**[パターンのみ一覧表（PDF形式）](@assets/2015/04/OLLpatterns.pdf)**　・・・パターンのみを1枚にまとめた表です。
+**[パターンのみ一覧表（PDF形式）](/downloads/2015/04/OLLpatterns.pdf)**　・・・パターンのみを1枚にまとめた表です。
 
 ### 一覧表
 

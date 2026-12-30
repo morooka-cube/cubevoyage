@@ -6,7 +6,7 @@ order: 14
 中級編で使用する手順を一覧にしました。手順だけ見たい場合にどうぞ。  
 このページをブックマークなどしておくと便利かと思います。
 
-[印刷用ページ（PDF）](@assets/2015/03/middlesummaryforprint.pdf)
+[印刷用ページ（PDF）](/downloads/2015/03/middlesummaryforprint.pdf)
 
 **ステップ３＋　中段を揃える**
 

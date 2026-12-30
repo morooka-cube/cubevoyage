@@ -115,6 +115,12 @@ order: 2        # 兄弟ページ間のソート順（昇順）
 - Astro の画像最適化（`imageService: 'compile'`）を有効化済み。Sharp でビルド時に変換される
 - カバー画像（`coverImage` frontmatter）は `<Image>` コンポーネント（`astro:assets`）で描画する
 - Markdown インライン画像（`![]()` 構文）もビルド時に最適化される。GIF はアニメーションを保持したまま通過する
-- Markdown のリンク先 `[...](@assets/...)`（原寸画像・PDF など）は `src/vite/asset-links.ts`（仮想モジュール
-  `virtual:asset-links`）と `src/components/MarkdownContent.astro` が `/_astro/` の原本 URL に解決する。
-  Markdown を描画するページは `<Content />` を `<MarkdownContent>` で包む（ADR 0009）
+- Markdown では `@assets/` の画像を表示（`![]()`）するだけにし、リンク先（`[...](@assets/...)`）には使わない。
+  Astro はリンクの `href` を解決しないため、リンク切れになる（ADR 0009）
+- 画像を拡大表示用にリンクしない。細部を見せたい図は、原本をそのまま本文に表示する。`image.layout: 'constrained'` により
+  本文幅に収まるよう表示され、端末に合った幅の候補（srcset）がビルド時に生成されるため、原本を縮小して置く必要はない
+
+### 配布ファイル
+
+壁紙・PDF などダウンロードさせるファイルは `public/downloads/YYYY/MM/ファイル名` に置き、
+`[...](/downloads/YYYY/MM/ファイル名)` の絶対パスでリンクする（記事内で表示する画像ではないため `src/assets/` の対象外）。

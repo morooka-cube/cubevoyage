@@ -54,7 +54,7 @@ CPを覚えるために、まずはOLLの時点での色配置のパターンを
 表を用意しましたので参考にしてください。
 
 **[CPパターン一覧表（googleドキュメント形式）](https://docs.google.com/document/d/1AWW-F-nIwFYLS-ZKlLrFArZed-p_Qqj8FNrC22fl6CM/edit?usp=sharing)  
-[OLL CP一覧表](@assets/2017/11/9cc7e58c724bc45687e4ecf651e58b9a.pdf)**
+[OLL CP一覧表](/downloads/2017/11/9cc7e58c724bc45687e4ecf651e58b9a.pdf)**
 
 「なにが違うのか分からん……」という方が多いかと思いますが、今はCPをみているので黄色だけではなく他の色も見る必要があります。  
 ポイントは、[PLLの2側面判断](/how-to-solve/advanced/pll2faceidentify/)と同じく「**対面色かどうか」という点に注目してみる**ことです。

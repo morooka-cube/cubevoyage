@@ -2,7 +2,6 @@
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
-import { assetLinks } from './src/vite/asset-links.ts';
 
 // https://astro.build/config
 export default defineConfig({
@@ -32,9 +31,7 @@ export default defineConfig({
   },
   image: {
     domains: [],
-  },
-  vite: {
-    // Markdown のリンク先 `@assets/...` を配信 URL に解決する（src/components/MarkdownContent.astro）
-    plugins: [assetLinks()],
+    // 画像は本文幅に収まる範囲で表示し、端末に合った幅の候補（srcset）を出し分ける
+    layout: 'constrained',
   },
 });
