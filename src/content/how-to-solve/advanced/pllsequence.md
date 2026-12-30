@@ -24,32 +24,32 @@ PLLは全部で21パターン、左右対称を同じものとして数えも13�
 いよいよ本題です。  
 優先順位が高いものから先に掲載しています。
 
-| 1.U-perm | [![7+-2](@assets/2015/02/7-2.gif)](@assets/2015/02/7-2.gif)[![7+-1](@assets/2015/02/7-1.gif)](@assets/2015/02/7-1.gif) |
+| 1.U-perm | ![7+-2](@assets/2015/02/7-2.gif)![7+-1](@assets/2015/02/7-1.gif) |
 | --- | --- |
 | 初級編で覚えた手順。<br>コーナーが全て揃っているので見分けやすい。<br>エッジのみを動かす、基本となる手順。 |  |
-| 2.T-perm | [![plln8T](@assets/2015/02/plln8T.gif)](@assets/2015/02/plln8T.gif) |
+| 2.T-perm | ![plln8T](@assets/2015/02/plln8T.gif) |
 | 初級編で覚えた手順。<br>コーナーが動くパターンの中で、最も回しやすい。<br>揃っている部分が特徴的であり、左右対称パターンも無いため、判断が簡単。 |  |
-| 3.Y-perm | [![plln15Y](@assets/2015/02/plln15Y.gif)](@assets/2015/02/plln15Y.gif) |
+| 3.Y-perm | ![plln15Y](@assets/2015/02/plln15Y.gif) |
 | 中級編で覚えた手順。<br>コーナーのペアが1個も出来ていないパターンの中で、最も回しやすい。<br>揃っている部分が特徴的であり、左右対称パターンも無いため、判断が比較的簡単。 |  |
-| 4.H-perm | [![7+-4](@assets/2015/02/7-4.gif)](@assets/2015/02/7-4.gif) |
+| 4.H-perm | ![7+-4](@assets/2015/02/7-4.gif) |
 | 中級編で覚えた手順。<br>コーナーが全て揃っていて見分けやすい上に、開始面がどこでもいいので間違えにくい。<br>ただ出現確率は低い。 |  |
-| 5.Z-perm | [![7+-3](@assets/2015/02/7-3-e1491833130704.gif)](@assets/2015/02/7-3-e1491833130704.gif) |
+| 5.Z-perm | ![7+-3](@assets/2015/02/7-3-e1491833130704.gif) |
 | 中級編で覚えた手順。<br>コーナーが全て揃っているので見分けやすい。 |  |
-| 6.J-perm | [![plln13Jb](@assets/2015/02/plln13Jb.gif)](@assets/2015/02/plln13Jb.gif)[![plln14Ja](@assets/2015/02/plln14Ja.gif)](@assets/2015/02/plln14Ja.gif) |
+| 6.J-perm | ![plln13Jb](@assets/2015/02/plln13Jb.gif)![plln14Ja](@assets/2015/02/plln14Ja.gif) |
 | パッと見でたくさん揃っているので見分けやすい。<br>手順が回しやすい。 |  |
-| 7.A-perm | [![plln3Ab](@assets/2015/02/plln3Ab.gif)](@assets/2015/02/plln3Ab.gif)[![plln4Aa](@assets/2015/02/plln4Aa.gif)](@assets/2015/02/plln4Aa.gif) |
+| 7.A-perm | ![plln3Ab](@assets/2015/02/plln3Ab.gif)![plln4Aa](@assets/2015/02/plln4Aa.gif) |
 | エッジが全て揃っているので見分けやすい。<br>コーナーのみを動かす、基本となる手順。<br>中級編手順だとZ-permが残るアンラッキーパターンなので、覚えるとお得。<br>持ち替えは必要だが、手数が短い。 |  |
-| 8.F-perm | [![plln10F](@assets/2015/02/plln10F.gif)](@assets/2015/02/plln10F.gif) |
+| 8.F-perm | ![plln10F](@assets/2015/02/plln10F.gif) |
 | 1ラインが揃っているので、比較的見分けやすい。<br>中級編手順だとH-permが残るアンラッキーパターン。<br>手順が長い。 |  |
-| 9.V-perm | [![plln9V](@assets/2015/02/plln9V.gif)](@assets/2015/02/plln9V.gif) |
+| 9.V-perm | ![plln9V](@assets/2015/02/plln9V.gif) |
 | 揃っている固まりがあるので、比較的見分けやすい。<br>ただし、A-permと見間違えやすいので注意が必要。<br>中級編手順だと開始位置によってはH-permやZ-permが残ることのあるパターン。<br>手順が回しにくい。 |  |
-| 10.R-perm | [![plln11Rb](@assets/2015/02/plln11Rb.gif)](@assets/2015/02/plln11Rb.gif)[![plln12Ra](@assets/2015/02/plln12Ra-e1462626887300.gif)](@assets/2015/02/plln12Ra-e1462626887300.gif) |
+| 10.R-perm | ![plln11Rb](@assets/2015/02/plln11Rb.gif)![plln12Ra](@assets/2015/02/plln12Ra-e1462626887300.gif) |
 | 全体的にあまり揃っていないので、判断が少し難しい。<br>手順があまり回しやすくない。 |  |
-| 11.E-perm | [![plln7E](@assets/2015/02/plln7E.gif)](@assets/2015/02/plln7E.gif) |
+| 11.E-perm | ![plln7E](@assets/2015/02/plln7E.gif) |
 | どこにもペアがない上に開始面がとても分かりづらいので、判断がとても難しい。<br>手順が長いうえにあまり回しやすくない。 |  |
-| 12.G-perm | [![plln16](@assets/2015/02/plln16.gif)](@assets/2015/02/plln16.gif)[![plln17](@assets/2015/02/plln17.gif)](@assets/2015/02/plln17.gif)[![plln18](@assets/2015/02/plln18.gif)](@assets/2015/02/plln18.gif)[![plln19](@assets/2015/02/plln19.gif)](@assets/2015/02/plln19.gif) |
+| 12.G-perm | ![plln16](@assets/2015/02/plln16.gif)![plln17](@assets/2015/02/plln17.gif)![plln18](@assets/2015/02/plln18.gif)![plln19](@assets/2015/02/plln19.gif) |
 | 全体的にあまり揃っていない上に4パターンもあるので、判断が難しく手順を間違えやすい。<br>手順があまり回しやすくないが、対称手順と逆手順で全部処理できるので、人によっては全パターンをすぐ覚えられる。<br>出現確率は高いので、覚えればお得。 |  |
-| 13.N-perm | [![plln20Na](@assets/2015/02/plln20Na.gif)](@assets/2015/02/plln20Na.gif)[![plln21Nb](@assets/2015/02/plln21Nb.gif)](@assets/2015/02/plln21Nb.gif) |
+| 13.N-perm | ![plln20Na](@assets/2015/02/plln20Na.gif)![plln21Nb](@assets/2015/02/plln21Nb.gif) |
 | 手順が長い上に回しにくい。<br>見た目が特徴的かつ開始面を気にしなくてよいため判断はしやすいが、左右対称パターンの判別に迷いやすい。<br>出現確率が低い。 |  |
 
 参考リンク:[PLLの確率 - roudai.net](http://roudai.net/pll/pll-chances/)

@@ -31,7 +31,7 @@ PLLの全パターン21種類の一覧です。
 | **n9 / V-perm** | ![](@assets/2015/02/plln9V.gif) | **R' U R U' R' F'w U' R U2 R' U' R U' R' Fw R**<br>R' U R' U' y R' F' R2 U' R' U R' F R F<br>**(U2) L' U L' U' y' R' F' R2 U' R' U R' F R F** |
 | **n10/ F-perm** | ![](@assets/2015/02/plln10F.gif) | **R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R**<br>(U) R' U2 R' U' y R' F' R2 U' R' U R' F R U' F |
 | **n11/ R-perm:b** | ![](@assets/2015/02/plln11Rb.gif) | R' U2 R U2 R' F R U R' U' R' F' R2' U' |
-| **n12/ R-perm:a** | [![plln12Ra](@assets/2015/02/plln12Ra-e1462626887300.gif)](@assets/2015/02/plln12Ra-e1462626887300.gif) | **R U' R' U' R U R D R' U' R D' R' U2 R' U'**<br>R U R' F' R U2 R' U2 R' F R U R U2 R' U'<br>**(U) R U2 R' U2 R B' R' U' R U R B R2 U**<br>(U') L U2 L' U2 L F' L' U' L U L F L2 U |
+| **n12/ R-perm:a** | ![plln12Ra](@assets/2015/02/plln12Ra-e1462626887300.gif) | **R U' R' U' R U R D R' U' R D' R' U2 R' U'**<br>R U R' F' R U2 R' U2 R' F R U R U2 R' U'<br>**(U) R U2 R' U2 R B' R' U' R U R B R2 U**<br>(U') L U2 L' U2 L F' L' U' L U L F L2 U |
 | **n13/ J-perm:b** | ![](@assets/2015/02/plln13Jb.gif) | **R U R' F' R U R' U' R' F R2 U' R' U'** |
 | **n14/ J-perm:a** | ![](@assets/2015/02/plln14Ja.gif) | **(U') L' U R' z R2 U R' U' R2 U D R'**<br>(U2) R' U2 R U R' z R2 U R' D R U'<br>**(U) R' U L' U2 R U' R' U2 L R U'**<br>L' U' L F L' U' L U L F' L2 U L U<br>(U2) x R2 F R F' R U2 Rw' U Rw U2 |
 | **n15/ Y-perm** | ![](@assets/2015/02/plln15Y.gif) | **F R U' R' U' R U R' F' R U R' U' R' F R F'**<br>F R' F R2 U' R' U' R U R' F' R U R' U' F'<br>**R' U' R U' R U R' F' R U R' U' R' F R2 U' R'2 U R** |

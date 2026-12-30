@@ -31,5 +31,7 @@ export default defineConfig({
   },
   image: {
     domains: [],
+    // 画像は本文幅に収まる範囲で表示し、端末に合った幅の候補（srcset）を出し分ける
+    layout: 'constrained',
   },
 });

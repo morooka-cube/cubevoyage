@@ -36,6 +36,7 @@ src/
   styles/global.css
 public/
   robots.txt
+  downloads/YYYY/MM/ ← 配布ファイル（壁紙・PDF）。/downloads/... でリンクする
 tests/
   nav-core.test.ts     ← ナビ導出ロジックの単体テスト
   build-output.test.ts ← ビルド成果物を検証するスモークテスト

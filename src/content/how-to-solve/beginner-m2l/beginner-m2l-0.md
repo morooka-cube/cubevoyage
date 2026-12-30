@@ -100,7 +100,7 @@ Cube Voyageでは、最も一般的なこちら↓の配色で説明していき
 
 ・上段、中段、下段、上面  
 勘違いがあると良くないので、念のため書いておきます。  
-[![](@assets/2018/06/beginnerm2l0-glossary-1-150x150.gif)](@assets/2018/06/beginnerm2l0-glossary-1.gif)  
+![](@assets/2018/06/beginnerm2l0-glossary-1.gif)  
 **これらは両手で持った時の場所を表しており、面の色とは無関係です。**
 
 **[ステップ１　下段エッジをそろえる　へ進む](/how-to-solve/beginner-m2l/step1/)**

@@ -68,13 +68,13 @@ PBLの理解のために、**ペア**という簡単な概念を導入します�
 表１には、ある一面を揃えた場合の側面色ペアの数とその確率を示しています。
 
 **表１　３種類のペア数と発生確率**  
-[![PBLchart](@assets/2015/08/PBLchart-300x223.png)](@assets/2015/08/PBLchart.png)
+![PBLchart](@assets/2015/08/PBLchart.png)
 
 OLLまで終わっていれば上段と下段の２面が揃っていて、その両方の側面についてペアの概念を考えることができます。  
 上段と下段の組み合わせをまとめたものが表２です。
 
 **表２　上下段のペア組み合わせによる手順とその確率**  
-[![PBLprobability](@assets/2015/08/PBLprobability-300x226.png)](@assets/2015/08/PBLprobability.png)
+![PBLprobability](@assets/2015/08/PBLprobability.png)
 
 PLLは既知なので、新たに覚えるべき手順は３つのPBLとなります。  
 下と上の側面にあるペアを両方ともB面に持って行き、手順を回します。
@@ -107,7 +107,7 @@ Ortega methodに限らず、222ではインスペクションタイムをどれ�
 ２側面判断は必須スキルです。図１に２側面判断のコツをまとめています。  
 対面色同士の関係を意識することが大事です。慣れれば簡単に裏側の状態を把握できます。
 
-[![pair-decision](@assets/2015/08/pair-decision-300x221.png)](@assets/2015/08/pair-decision.png)  
+![pair-decision](@assets/2015/08/pair-decision.png)  
 **図１　ペアの２側面判断基準**
 
 (2015/08/25 執筆者：[大村　周平](/author/#大村周平)）

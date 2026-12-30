@@ -165,6 +165,21 @@ describe("画像最適化", () => {
   });
 });
 
+describe("@assets へのリンク", () => {
+  const pages = () => contentUrlPaths().map((p) => ({ path: p, html: read(`${p.slice(1)}index.html`) }));
+
+  it("href に @assets/ が残らない（Markdown のリンク先に @assets/ を使っていない）", () => {
+    const unresolved = pages().filter(({ html }) => html.includes('href="@assets/'));
+    expect(unresolved.map(({ path }) => path)).toEqual([]);
+  });
+
+  it("配布ファイル（/downloads/）へのリンク先がすべて存在する", () => {
+    const targets = new Set(pages().flatMap(({ html }) => hrefs(html).filter((h) => h.startsWith("/downloads/"))));
+    expect(targets.size).toBeGreaterThan(0);
+    expect([...targets].filter((t) => !existsSync(`${clientDir}${t}`))).toEqual([]);
+  });
+});
+
 describe("アナリティクス計測", () => {
   // 送信先は trailingSlash: 'always' に合わせた末尾スラッシュ付きの /api/hit/
   const quotedEndpoint = (path: string) => new RegExp(`["'\`]${path}["'\`]`);
