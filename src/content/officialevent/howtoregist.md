@@ -14,23 +14,23 @@ SCJアカウントを持っていない場合は、まずSCJアカウントを�
 
 まず[SCJのホームページ](https://speedcubing.or.jp/)から、右上のログインを押し、ユーザー新規登録のページに移ります。
 
-[![](@assets/2016/03/9df3befb5dff1dd2b86b3ba55fe674fa.png)](@assets/2016/03/9df3befb5dff1dd2b86b3ba55fe674fa.png)
+![](@assets/2016/03/9df3befb5dff1dd2b86b3ba55fe674fa.png)
 
 ユーザー新規登録ページで名前、パスワード、性別、生年月日、住んでいる都道府県を入力し、登録を押すとSCJアカウントが作成されます。
 
-[![](@assets/2016/03/d983a579d8f430e629b668f047c62687.png)](@assets/2016/03/d983a579d8f430e629b668f047c62687.png)
+![](@assets/2016/03/d983a579d8f430e629b668f047c62687.png)
 
 ### 大会の申し込み方法
 
 大会の申し込み期間になると、申し込みページがオープンします。
 
-[![](@assets/2016/03/300b8fbeba693d6e820679e734133190.png)](@assets/2016/03/300b8fbeba693d6e820679e734133190.png)
+![](@assets/2016/03/300b8fbeba693d6e820679e734133190.png)
 
 申し込みは先着順で、定員になると申し込みができなくなるので注意しましょう。  
 申し込みの情報配信は[SCJ公式twitter](https://twitter.com/scj_speedcubing)でも行っています。
 
 SCJアカウントでログインを行い申し込みページの下の方に行くと、申し込みフォームがあります。  
-[![](@assets/2016/03/c62bddae992e6a33f9c24ae0ef4e1ee1.png)](@assets/2016/03/c62bddae992e6a33f9c24ae0ef4e1ee1.png)
+![](@assets/2016/03/c62bddae992e6a33f9c24ae0ef4e1ee1.png)
 
 ここに必要事項を記入します。
 
@@ -38,7 +38,7 @@ SCJアカウントでログインを行い申し込みページの下の方に�
 
 申し込みが完了すると、申し込み時に入力したメールアドレスに確認メールが届きます。
 
-[![](@assets/2016/03/055820bcff044bb6d7b4dd4dd592c216.png)](@assets/2016/03/055820bcff044bb6d7b4dd4dd592c216.png)
+![](@assets/2016/03/055820bcff044bb6d7b4dd4dd592c216.png)
 
 メールが届かない場合は問い合わせてみましょう。
 

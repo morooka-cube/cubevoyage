@@ -4,7 +4,7 @@ date: "2018-06-13"
 order: 20
 ---
 ステップ２では、中段の４つのエッジをそろえます。  
-[![](@assets/2018/06/beginnerm2l0-2.gif)](@assets/2018/06/beginnerm2l0-2.gif)[![](@assets/2018/06/beginnerm2l0-2d.gif)](@assets/2018/06/beginnerm2l0-2d.gif)
+![](@assets/2018/06/beginnerm2l0-2.gif)![](@assets/2018/06/beginnerm2l0-2d.gif)
 
 ここも先ほどと同様に、パーツ単位で考えていくようにしましょう。
 
@@ -41,9 +41,9 @@ order: 20
 （画像が小さい場合はクリックしてください）
 
 **①右に入れる場合**  
-[![](@assets/2018/06/m2lbeggineralgimages2-1.png)](@assets/2018/06/m2lbeggineralgimages2-1.png)  
+![](@assets/2018/06/m2lbeggineralgimages2-1.png)  
 **②左に入れる場合**  
-[![](@assets/2018/06/m2lbeggineralgimages2-2.png)](@assets/2018/06/m2lbeggineralgimages2-2.png)
+![](@assets/2018/06/m2lbeggineralgimages2-2.png)
 
 手順はたった3手で、非常にシンプルです。少し考えれば理屈もわかるのではないでしょうか。  
 また、これらの２つは鏡写しになっているだけなので、本質的にはどちらも同じ手順です。  

@@ -57,19 +57,19 @@ order: 0
 
 　センターを揃える際に覚えておくと便利な手順**の一例**を掲載しておきますので、参考にしてください。
 
-| [![6center7](@assets/2017/01/6center7.gif)](@assets/2017/01/6center7.gif) | **3r U' 3r'** |
+| ![6center7](@assets/2017/01/6center7.gif) | **3r U' 3r'** |
 | --- | --- |
-| [![6center5](@assets/2017/01/6center5.gif)](@assets/2017/01/6center5.gif) | **3r U 3r'** |
-| [![6center6](@assets/2017/01/6center6.gif)](@assets/2017/01/6center6.gif) | **2R 2L' U 2R' 2L** |
-| [![6center1](@assets/2017/01/6center1.gif)](@assets/2017/01/6center1.gif) | **4R U 4R'** |
-| [![6center2](@assets/2017/01/6center2.gif)](@assets/2017/01/6center2.gif) | **3l F' 3l'** |
-| [![6center3](@assets/2017/01/6center3.gif)](@assets/2017/01/6center3.gif) | **3R U' 3R'** |
-| [![6center4](@assets/2017/01/6center4.gif)](@assets/2017/01/6center4.gif) | **3r U 3r' U 3R U2 3R'** |
-| [![6center8](@assets/2017/01/6center8.gif)](@assets/2017/01/6center8.gif) | **2R U 3r U' 2R' U 3r'** |
-| [![6center9](@assets/2017/01/6center9.gif)](@assets/2017/01/6center9.gif) | **2R U' 3r U 2R' U' 3r'** |
-| [![6center10](@assets/2017/01/6center10-1.gif)](@assets/2017/01/6center10-1.gif) | **3r U 3r' U 3r U2 3r'**<br>(U') 3r U' 3l' U 3r' U' 3l |
-| [![6center11](@assets/2017/01/6center11.gif)](@assets/2017/01/6center11.gif) | **2R U' 3L' U 2R' U' 3L** |
-| [![6center12](@assets/2017/01/6center12-1.gif)](@assets/2017/01/6center12-1.gif) | **2R U' 2L' 3r U 2R' U' 2L 3r'** |
+| ![6center5](@assets/2017/01/6center5.gif) | **3r U 3r'** |
+| ![6center6](@assets/2017/01/6center6.gif) | **2R 2L' U 2R' 2L** |
+| ![6center1](@assets/2017/01/6center1.gif) | **4R U 4R'** |
+| ![6center2](@assets/2017/01/6center2.gif) | **3l F' 3l'** |
+| ![6center3](@assets/2017/01/6center3.gif) | **3R U' 3R'** |
+| ![6center4](@assets/2017/01/6center4.gif) | **3r U 3r' U 3R U2 3R'** |
+| ![6center8](@assets/2017/01/6center8.gif) | **2R U 3r U' 2R' U 3r'** |
+| ![6center9](@assets/2017/01/6center9.gif) | **2R U' 3r U 2R' U' 3r'** |
+| ![6center10](@assets/2017/01/6center10-1.gif) | **3r U 3r' U 3r U2 3r'**<br>(U') 3r U' 3l' U 3r' U' 3l |
+| ![6center11](@assets/2017/01/6center11.gif) | **2R U' 3L' U 2R' U' 3L** |
+| ![6center12](@assets/2017/01/6center12-1.gif) | **2R U' 2L' 3r U 2R' U' 2L 3r'** |
 
 ### エッジ
 
@@ -87,12 +87,12 @@ order: 0
 　6x6x6の3パートでは、4x4と同様OLLパリティやPLLパリティがありますが、これらは4x4と全く同じ手順で揃えることができます。6x6を「1列,2列,2列,1列」で分割すれば4x4と同じだと解釈できるからです。
 
 　ちなみに、エッジパートの最後に画像のようなパリティ  
-[![6parity1](@assets/2017/01/6parity1.gif)](@assets/2017/01/6parity1.gif)  
+![6parity1](@assets/2017/01/6parity1.gif)  
 が残った場合、これは3パートのOLLまで残しておいてください。  
 　6x6は5x5と違い、OLLパリティが存在します。そのため、このエッジが  
-[![6parity2](@assets/2017/01/6parity2.gif)](@assets/2017/01/6parity2.gif)  
+![6parity2](@assets/2017/01/6parity2.gif)  
 このようなパリティなのか、それとも  
-[![6parity3](@assets/2017/01/6parity3.gif)](@assets/2017/01/6parity3.gif)  
+![6parity3](@assets/2017/01/6parity3.gif)  
 このようなパリティなのかは、LLになるまで判断することができません。  
 3パートの前にこれを処理してしまうと、後にOLLパリティをもう一度やる羽目になってしまう場合があります。そのため、このようなエッジが残った場合は、LLまで残しておくのが得策と言えます。  
 　またこれをうまく利用するため、このエッジはなるべくLLのエッジに残しておくのがよいでしょう。

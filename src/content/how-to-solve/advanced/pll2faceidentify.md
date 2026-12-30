@@ -47,7 +47,7 @@ PLLにはF面,B面,L面,R面の4つの側面があります。ですが、一度
 「色が違う」というのも考えて判断していく必要があります。
 
 ここで問題になってくるのは、「**同じPLLでも向きによって色の配置が変わってくる**」という点です。  
-[![2sokumen2](@assets/2016/03/2sokumen2.gif)](@assets/2016/03/2sokumen2.gif)[![2sokumen3](@assets/2016/03/2sokumen3.gif)](@assets/2016/03/2sokumen3.gif)  
+![2sokumen2](@assets/2016/03/2sokumen2.gif)![2sokumen3](@assets/2016/03/2sokumen3.gif)  
 例えば上の2つの図は、色配置が違いますがどちらも同じT-permの状態です。  
 これらを同じパターンとして判断できなければなりません。では、どこを見て判断すればいいのでしょうか？
 
@@ -67,14 +67,14 @@ PLLの2側面判断は、大きく分けて2つの方法があります。
 その一つが、これから説明する「**パーツ配置による判別法**」です。
 
 具体的な例を見てみましょう。  
-[![2sokumen4](@assets/2016/03/2sokumen4.gif)](@assets/2016/03/2sokumen4.gif)  
+![2sokumen4](@assets/2016/03/2sokumen4.gif)  
 この図はどのPLLか分かりますか？
 
 まず、コーナーを見てみましょう。コーナーはF面が揃っていてR面は揃っていないので、奥2つの隣接交換であることがわかります。  
 続いてエッジを見てみると、R面は揃っています。そしてF面は対面色になっているので、このエッジはB面に行きます。
 
 ここまでの情報から、このPLLは**T-perm**であると決定することができます。  
-[![2sokumen5](@assets/2016/03/2sokumen5.gif)](@assets/2016/03/2sokumen5.gif)
+![2sokumen5](@assets/2016/03/2sokumen5.gif)
 
 このように**色配置から「パーツの配置・交換がどのようになっているのか」を決定していく**ことで、PLLを絞り込んでいくことができるようになります。
 
@@ -82,13 +82,13 @@ PLLを覚える際に、PLLのパーツの交換は全て頭に入っている�
 これを利用して、パーツの配置から交換関係を導き出し、それに該当するPLLを探すことで、2側面だけでもPLLを判別することができます。
 
 もう1例見てみましょう。  
-[![2sokumen7](@assets/2016/03/2sokumen7.gif)](@assets/2016/03/2sokumen7.gif)  
+![2sokumen7](@assets/2016/03/2sokumen7.gif)  
 この図では、コーナーは全て揃っています。  
 そして手前のエッジも揃っているため、この時点でUpermのどちらかであることは確定します。  
 R面のエッジをみると、これはコーナーと「対面色でない」関係にあるため、このパーツはL面ではなくB面に移動することがわかります。
 
 よってこのパターンは左回りの**U-perm:a**であることがわかります。  
-[![2sokumen6](@assets/2016/03/2sokumen6.gif)](@assets/2016/03/2sokumen6.gif)
+![2sokumen6](@assets/2016/03/2sokumen6.gif)
 
 ここまでの内容は、おそらく4側面判断の時と大きく変わらないはずです。情報量は減っているものの、基本的な考え方は4側面判断とほぼ同じでしょう。
 
@@ -106,9 +106,9 @@ R面のエッジをみると、これはコーナーと「対面色でない」�
 ### ②色配置による判別法 - 難しいパターンの判別法
 
 では、こちらを見てください。  
-[![2sokumen8](@assets/2016/03/2sokumen8.gif)](@assets/2016/03/2sokumen8.gif)  
+![2sokumen8](@assets/2016/03/2sokumen8.gif)  
 このパターンは**R-perm:a**です。では、T-permと並べてみましょう。  
-[![2sokumen9](@assets/2016/03/2sokumen9.gif)](@assets/2016/03/2sokumen9.gif)[![2sokumen10](@assets/2016/03/2sokumen10.gif)](@assets/2016/03/2sokumen10.gif)
+![2sokumen9](@assets/2016/03/2sokumen9.gif)![2sokumen10](@assets/2016/03/2sokumen10.gif)
 
 この2パターンをこの側面の情報だけで判別するのは少し難しいですね。  
 こういうパターンについては、パーツの交換の情報に加えて、もう一つの判別方法である**色配置から直接判断する方法**で判断します。
@@ -130,10 +130,10 @@ R面のエッジをみると、これはコーナーと「対面色でない」�
 参考に、色の配置が非常に似ているパターンをいくつか挙げておきます。
 
 AとGとR  
-[![2sokumen15](@assets/2016/03/2sokumen15.gif)](@assets/2016/03/2sokumen15.gif)[![2sokumen16](@assets/2016/03/2sokumen16.gif)](@assets/2016/03/2sokumen16.gif)[![2sokumen17](@assets/2016/03/2sokumen17.gif)](@assets/2016/03/2sokumen17.gif)
+![2sokumen15](@assets/2016/03/2sokumen15.gif)![2sokumen16](@assets/2016/03/2sokumen16.gif)![2sokumen17](@assets/2016/03/2sokumen17.gif)
 
 VとYとE  
-[![2sokumen13](@assets/2016/03/2sokumen13.gif)](@assets/2016/03/2sokumen13.gif)[![2sokumen14](@assets/2016/03/2sokumen14.gif)](@assets/2016/03/2sokumen14.gif)[![2sokumen12](@assets/2016/03/2sokumen12.gif)](@assets/2016/03/2sokumen12.gif)
+![2sokumen13](@assets/2016/03/2sokumen13.gif)![2sokumen14](@assets/2016/03/2sokumen14.gif)![2sokumen12](@assets/2016/03/2sokumen12.gif)
 
 ただ、あまりに難しい場合は他の面を見て判断したほうが早いこともあります。  
 判別が難しすぎるパターンを無理に2側面で判断する必要はないので、**難しい中でもまだ比較的分かりやすいパターンから、少しずつ判断基準を作っていく**とよいでしょう。

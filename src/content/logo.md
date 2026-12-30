@@ -10,7 +10,7 @@ Cube Voyage All Rights Reserved. Illustrated By [espr](/author/#えすぷれ). L
 
 ### ロゴ
 
-[![Cube Voyage logo 512x512](@assets/2017/04/Cube-Voyage-logo-2D-512.png)](@assets/2017/04/Cube-Voyage-logo-2D-512.png)
+![Cube Voyage logo 512x512](@assets/2017/04/Cube-Voyage-logo-2D-512.png)
 
 ### PC向け壁紙
 

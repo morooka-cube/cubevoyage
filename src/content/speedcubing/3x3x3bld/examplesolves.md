@@ -20,7 +20,7 @@ order: 0
 ### ソルブ実例その１
 
 **スクランブル：B' U2 R2 D2 F2 L2 R' F' L' R' D' R' F2 U' R2 U L' B' D**  
-[![jiturei1](@assets/2016/02/jiturei11.gif)](@assets/2016/02/jiturei11.gif)
+![jiturei1](@assets/2016/02/jiturei11.gif)
 
 **エッジ分析：**  
 (DF>)UL>DL>RU>LF>BD>LB>BU>BR>FU>RF(>FD)  
@@ -85,7 +85,7 @@ EOが起こった場所（今回はDR）を覚えておきます。これにつ�
 ### ソルブ実例その２
 
 **スクランブル：U F2 D2 B2 F2 D' F L' U2 R U' B' L' D' B2 U' F' D2 F2**  
-[![jiturei5](@assets/2016/02/jiturei5.gif)](@assets/2016/02/jiturei5.gif)
+![jiturei5](@assets/2016/02/jiturei5.gif)
 
 **エッジ分析：**  
 (DF>)LU>DR>RF(>DF)  
@@ -169,7 +169,7 @@ DFから始まるループがパーツ4つで終わっており、まだ分析�
 ### ソルブ実例その３
 
 **スクランブル：D' F2 D L2 D' L2 R' F' L F' R' B2 F' L2 D B2 U2 L D2**  
-[![jiturei6](@assets/2016/02/jiturei6.gif)](@assets/2016/02/jiturei6.gif)
+![jiturei6](@assets/2016/02/jiturei6.gif)
 
 **エッジ分析：**  
 (DF>)UL>DL>RU>DR>FL>DB>BL>UB>RB>UF>FR(>DF)  

@@ -174,13 +174,13 @@ describe("@assets へのリンク", () => {
   });
 
   it("サムネイル画像のリンク先が原寸ファイルとして出力される", () => {
-    const html = read("speedcubing/3x3x3bld/coeoalgs/index.html");
-    expect(html).toMatch(/<a href="\/_astro\/CO1\.[\w-]+\.gif"><img [^>]*src="\/_astro\/CO1\.[^"]+\.webp"/);
+    const html = read("speedcubing/other/megaminx/block-building/index.html");
+    expect(html).toMatch(/<a href="\/_astro\/IMG_6293\.[\w-]+\.png"><img [^>]*src="\/_astro\/IMG_6293-300x225\.[^"]+\.webp"/);
   });
 
   it("解決したリンク先ファイルがすべて存在する", () => {
     const targets = new Set(pages().flatMap(({ html }) => hrefs(html).filter((h) => h.startsWith("/_astro/"))));
-    expect(targets.size).toBeGreaterThan(300);
+    expect(targets.size).toBeGreaterThan(50);
     expect([...targets].filter((t) => !existsSync(`${clientDir}${t}`))).toEqual([]);
   });
 });

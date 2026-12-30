@@ -4,7 +4,7 @@ date: "2018-06-13"
 order: 30
 ---
 ステップ３では、下段のコーナー４つをそろえます。  
-[![](@assets/2018/06/beginnerm2l0-3.gif)](@assets/2018/06/beginnerm2l0-3.gif)[![](@assets/2018/06/beginnerm2l0-3d.gif)](@assets/2018/06/beginnerm2l0-3d.gif)  
+![](@assets/2018/06/beginnerm2l0-3.gif)![](@assets/2018/06/beginnerm2l0-3d.gif)  
 これにより、下２段がすべて完成することになります。
 
 ### そろえ方
@@ -33,9 +33,9 @@ order: 30
 そして、コーナーパーツが右奥にあるか、左奥にあるかで、それぞれ別の手順を回します。
 
 **①右奥にあるパーツを、右手前に入れる場合**  
-[![](@assets/2018/06/m2lbeggineralgimages3-2.png)](@assets/2018/06/m2lbeggineralgimages3-2.png)  
+![](@assets/2018/06/m2lbeggineralgimages3-2.png)  
 **②左奥にあるパーツを、左手前に入れる場合**  
-[![](@assets/2018/06/m2lbeggineralgimages3-4.png)](@assets/2018/06/m2lbeggineralgimages3-4.png)  
+![](@assets/2018/06/m2lbeggineralgimages3-4.png)  
 左上から順番に、７手の手順を回していってください。  
 「180度」と書かれた部分は180度回してください。  
 ステップ２で出てきた「基本手順」を組み合わせてできている手順なので、それを意識すると覚えやすいと思います。
@@ -46,7 +46,7 @@ order: 30
 [![](@assets/2018/06/463b4003e1e7ad67e4d6ee979fdc9010-300x225.gif)](@assets/2018/06/463b4003e1e7ad67e4d6ee979fdc9010.gif)
 
 この状態から、次の手順を回します。  
-[![](@assets/2018/06/m2lbeggineralgimages3-3.png)](@assets/2018/06/m2lbeggineralgimages3-3.png)  
+![](@assets/2018/06/m2lbeggineralgimages3-3.png)  
 4手の手順を3回繰り返してください。  
 これは特に理屈とかではなく、「こういうものだ」と覚えるとよいと思います。
 
