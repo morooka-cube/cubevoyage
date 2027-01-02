@@ -14,9 +14,9 @@
     "deploy": "export TZ=Asia/Tokyo; cf workers types && astro build && cf deploy --prebuilt"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^15.0.0",
+    "@astrojs/cloudflare": "^15.0.1",
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.3"
+    "astro": "^7.5.5"
   },
   "devDependencies": {
     "@astrojs/ts-content-mapper": "^0.2.1",
